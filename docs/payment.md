@@ -1,0 +1,1 @@
+The restaurant accepts payments via UPI, debit cards, and credit cards.

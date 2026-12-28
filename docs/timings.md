@@ -1,0 +1,1 @@
+The restaurant is open daily from 8 AM to 10 PM.

@@ -2,6 +2,9 @@
   "name": "langchain_agent",
   "version": "1.0.0",
   "main": "chat.js",
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -13,8 +16,10 @@
   "dependencies": {
     "@langchain/core": "^1.5.7",
     "@langchain/openai": "^1.5.8",
+    "@qdrant/js-client-rest": "^1.21.0",
     "dotenv": "^18.0.10",
     "langchain": "^1.6.14",
+    "openai": "^6.49.0",
     "zod": "^4.6.7"
   }
 }
